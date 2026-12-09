@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>List of dsa</title>
+        <style>
+            .banner{
+                width:100%;
+                height:140px;
+                background-image:url("banner1.jpg");
+                background-size:cover;
+                background-position:center;
+            }
+
+            @font-face{
+                font-family:"JetBrains Mono";
+                src:url("JetBrains_Mono.zip");
+                font: weight 6px;
+            }
+            h1{
+                font-family:"JetBrains Mono",monospace;
+            }
+
+            .flicker{
+                position:fixed;
+                right:20px;
+                bottom:20px;
+                width:80px;
+                animation:flicker 3s infinite;
+            }
+
+            @keyframes flicker{
+                0%  {opacity:1;}
+                30% {opacity:0.5;}
+                50% {opacity:1;}
+                70% {opacity:0.5;}
+                100%{opacity:1;}
+
+            }
+        </style>
+        
+    </head>
+    <body>
+        <div class="banner"></div>
+        <img class="flicker" src="greeny.png"></img>
+        <h1>LIST OF DSA SOLVED:</h1>
+
+        <a href="https://www.geeksforgeeks.org/data-structures/">GeeksforGeeks</a>
+        
+    </body>
+</html>
